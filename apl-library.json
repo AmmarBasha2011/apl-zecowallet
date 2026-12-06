@@ -1,0 +1,20 @@
+{
+  "name": "zecowallet",
+  "package": "zecowallet",
+  "version": "1.0.0",
+  "title": "مكتبة zecowallet — مكتبة zecowallet للغة APL للغة APL",
+  "description": "مكتبة zecowallet للغة APL. كلمات عربية للغة APL تلف حزمة zecowallet.",
+  "entry": "zecowallet_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "zecowallet"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "zecowallet"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-zecowallet"
+}
