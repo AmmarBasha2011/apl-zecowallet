@@ -3,7 +3,7 @@
  "package": "zecowallet",
  "version": "1.0.0",
  "title": "مكتبة zecowallet للغة APL",
- "description": "مكتبة zecowallet للغة APL. كلمات عربية للغة APL تلف حزمة zecowallet.",
+ "description": "محفظة Zeco بواجهة طرفية ونواة تشفير بأسماء عربية: العناوين والتحويل.",
  "entry": "zecowallet_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
